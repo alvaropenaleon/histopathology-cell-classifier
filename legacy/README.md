@@ -1,0 +1,1 @@
+The research investigates classical machine learning and convolutional neural network approaches to cancerous cell identification and histopathological cell-type classification using a modified CRCHistoPhenotypes dataset.

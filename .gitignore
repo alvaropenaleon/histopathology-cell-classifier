@@ -1,0 +1,40 @@
+# Datasets
+/data/raw/
+/data/interim/
+/data/processed/
+
+# Generated artifacts
+/artifacts/
+/checkpoints/
+/mlruns/
+/mlartifacts/
+/mlflow.db
+
+# Model binaries
+*.sav
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+*.safetensors
+
+# Python environments
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# macOS
+.DS_Store
